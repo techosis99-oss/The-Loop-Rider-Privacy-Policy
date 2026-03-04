@@ -1,37 +1,32 @@
-The-Loop-Rider-Privacy-Policy
+# Privacy Policy – The Loop Rider
 
-The Loop Rider is a simple offline game created by a single independent developer for learning and entertainment purposes. This Privacy Policy explains how information is handled when you use the game.
+The Loop Rider respects your privacy and is committed to protecting user information. This Privacy Policy explains how data is handled when you use The Loop Rider mobile game.
 
-Information Collection and Use
+## Information Collection and Use
 
-The Loop Rider does not collect, store, or share any personally identifiable information from users. The game runs completely offline and does not require an internet connection to function.
+The Loop Rider does not collect, store, transmit, or share any personal or sensitive user data. The game functions completely offline and does not require users to provide any personal information.
 
-Log Data
+## App Permissions
 
-The Loop Rider does not collect log data, analytics, or usage statistics. Any technical or system-generated data remains on the user’s device and is not accessed or stored by the developer.
+The Loop Rider does not request unnecessary device permissions. The game does not access contacts, location, camera, microphone, storage, messages, or any other sensitive device features.
 
-Cookies
+## Third-Party Services
 
-The Loop Rider does not use cookies or any tracking technologies.
+The Loop Rider does not use third-party services, SDKs, analytics tools, advertisements, or tracking technologies. No user data is shared with any external entities.
 
-Third-Party Services
+## Children’s Privacy
 
-The Loop Rider does not use or integrate third-party services, advertisements, or external SDKs that collect user data.
+The Loop Rider is safe for users of all age groups and does not contain adult content. The game does not knowingly collect personal information from children under the age of 13 or from any users.
 
-Information Accuracy Disclaimer
+## Data Security
 
-The game is created primarily for learning and entertainment purposes. While efforts are made to ensure the game functions properly, the developer does not guarantee that the game will always be free from bugs, errors, or interruptions.
+Since The Loop Rider does not collect or store user data, there is no risk of unauthorized access, data breaches, or misuse of personal information.
 
-Children’s Privacy
+## Changes to This Privacy Policy
 
-The Loop Rider is suitable for players of all ages. The game does not contain adult content and does not knowingly collect any personal information from children under the age of 13 or any other users.
+This Privacy Policy may be updated in the future if the game’s functionality changes. Any updates will be reflected on this page.
 
-Changes to This Privacy Policy
+## Contact
 
-This Privacy Policy may be updated from time to time. Any changes will be reflected on this page.
-
-Contact Us
-
-If you have any questions or concerns about this Privacy Policy, please contact us at:
-
+If you have any questions about this Privacy Policy, you may contact us at:
 Email: [techosis99@gmail.com](mailto:techosis99@gmail.com)
